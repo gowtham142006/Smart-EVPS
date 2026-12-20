@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "author": "Gowtham A",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "board-esp32-devkit-c-v4", "id": "esp", "top": 20, "left": 0, "attrs": {} },
+    {
+      "type": "wokwi-lcd1602",
+      "id": "lcd1",
+      "top": -150,
+      "left": -85,
+      "attrs": { "pins": "i2c" }
+    },
+    { "type": "wokwi-led", "id": "led1", "top": 80, "left": 145, "attrs": { "color": "red" } },
+    { "type": "wokwi-buzzer", "id": "bz1", "top": 140, "left": 145, "attrs": { "volume": "0.1" } }
+  ],
+  "connections": [
+    [ "lcd1:GND", "esp:GND.1", "black", [ "h-25", "v135", "h77.2", "v156.6" ] ],
+    [ "lcd1:VCC", "esp:5V", "red", [ "h-35", "v329.3", "h120.61" ] ],
+    [ "lcd1:SDA", "esp:21", "blue", [ "h-15", "v105", "h211.2", "v90.8" ] ],
+    [ "lcd1:SCL", "esp:22", "yellow", [ "h-10", "v85", "h215", "v10" ] ],
+    [ "led1:A", "esp:25", "red", [ "v20", "h-189.2", "v-16.4" ] ],
+    [ "led1:C", "esp:GND.2", "black", [ "v10", "h-25.6", "v-83.2" ] ],
+    [ "bz1:1", "esp:26", "purple", [ "v15", "h-181.6", "v-103.8" ] ],
+    [ "bz1:2", "esp:GND.2", "black", [ "v25.6", "h67.6", "v-200.8" ] ]
+  ],
+  "dependencies": {}
+}
