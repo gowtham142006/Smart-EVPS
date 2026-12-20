@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "author": "Gowtham . A",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "board-esp32-devkit-c-v4", "id": "esp", "top": -76.8, "left": 168.04, "attrs": {} },
+    {
+      "type": "wokwi-pushbutton-6mm",
+      "id": "btn1",
+      "top": 65,
+      "left": 355.2,
+      "attrs": { "color": "green", "xray": "1" }
+    }
+  ],
+  "connections": [
+    [ "esp:TX", "$serialMonitor:RX", "", [] ],
+    [ "esp:RX", "$serialMonitor:TX", "", [] ],
+    [ "btn1:1.l", "esp:4", "green", [ "h0" ] ],
+    [ "btn1:2.r", "esp:GND.3", "green", [ "h39.2", "v-57.2" ] ]
+  ],
+  "dependencies": {}
+}
